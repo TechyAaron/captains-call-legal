@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Captain’s Call</title>
+<meta name="description" content="What Captain’s Call uses, what leaves your phone, and how to delete your data.">
+<style>
+  :root { --bg: #ffffff; --text: #1b2430; --muted: #556170; --line: #e3e8ee; --accent: #0b5cab; --soft: #f4f7fa; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1520; --text: #eef2f6; --muted: #a9b6c4; --line: #223244; --accent: #7fb8ff; --soft: #12202f; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 700px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h3 { font-size: 17px; margin: 20px 0 4px; }
+  p, li { margin: 8px 0; }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  .summary { background: var(--soft); border: 1px solid var(--line); border-radius: 12px; padding: 4px 20px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  a { color: var(--accent); }
+  nav { margin-bottom: 24px; font-size: 15px; }
+  .wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">Captain’s Call</a> · <strong>Privacy Policy</strong> · <a href="terms.html">Terms of Use</a></nav>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Captain’s Call · Effective December 2, 2026</p>
+
+<div class="summary">
+<p><strong>The short version</strong></p>
+<ul>
+  <li>There are <strong>no accounts</strong>, <strong>no ads</strong>, and <strong>no tracking</strong>. We don’t sell or share your data for advertising, and we don’t follow you across other apps or websites.</li>
+  <li>Your <strong>photos and boat day memories stay on your phone</strong>. They are never uploaded.</li>
+  <li>To get weather, the app sends the <strong>location of the spot you’re looking at</strong> to public weather services (like the National Weather Service).</li>
+  <li>If storm alerts are on, your <strong>saved spots and alert settings</strong> are stored on our alert server under a random ID that isn’t tied to your name, email or phone number.</li>
+  <li>You can <strong>delete that data any time</strong>: Me → Privacy → <em>Delete my data</em>.</li>
+</ul>
+</div>
+
+<p>This policy explains what Captain’s Call (“the app”, “we”, “us”), made by Aaron James Wachob, does with information. It describes how the app actually works today. If that changes, we’ll update this page and the date above.</p>
+
+<h2>1. What stays on your phone</h2>
+<p>Most of the app’s information is stored only on your phone, in the app’s own storage:</p>
+<ul>
+  <li>your boat (type and length), the activities you picked, and your settings;</li>
+  <li>your saved spots (names and map locations);</li>
+  <li>your boat day memories: photos and videos you add, the people you list, your ratings, notes, and the weather saved with each day;</li>
+  <li>a small cache of recent forecasts and NOAA’s list of tide stations.</li>
+</ul>
+<p>We can’t see any of this unless it’s sent somewhere as described below. Deleting the app deletes it from your phone.</p>
+
+<h2>2. Location</h2>
+<ul>
+  <li><strong>When:</strong> only while you’re using the app (“While Using the App”). The app never uses your location in the background, and you can say no; you can still pick spots by searching.</li>
+  <li><strong>What for:</strong> to show the forecast where you are (“Current location”), and to save your current location as a spot if you choose to.</li>
+  <li><strong>Where it goes:</strong> to show a forecast, the coordinates of the place you’re looking at (your current location or a saved spot, rounded to about 11 meters / 36 feet) are sent to the weather services listed in section 5. When you search for a place, your search words and your rough area (rounded to about 1 km) are sent to the place-search service so nearby results come first.</li>
+  <li><strong>Our server:</strong> your current location is <strong>never</strong> sent to our alert server. Only spots you <em>save</em> are sent there, and only while alerts are on (section 4).</li>
+</ul>
+
+<h2>3. Photos and boat day memories</h2>
+<ul>
+  <li><strong>Nothing is uploaded.</strong> Photos and videos you add to a memory are copied into the app’s own storage on your phone, so they stay even if you delete them from your camera roll.</li>
+  <li><strong>Finding boat days (optional):</strong> if you allow photo access, the app looks at <em>when and where</em> your photos from the last 3 days were taken, on your phone, to suggest saving a boat day when they were taken near one of your saved spots. The photos themselves aren’t sent anywhere. If you only share some photos with the app (iPhone “Limited Access”), only those are looked at.</li>
+  <li><strong>Weather for a memory:</strong> when you save a memory, the app asks Open-Meteo for the weather that day at that spot (sending the spot’s location and the date).</li>
+  <li><strong>Sharing:</strong> a share card is only created when you tap Share, and it goes only where you choose in your phone’s share sheet.</li>
+</ul>
+
+<h2>4. Storm alerts and our alert server</h2>
+<p>To send storm warnings to your phone, our alert server needs to know which spots to watch. It runs on <a href="https://supabase.com/privacy">Supabase</a>, with servers in the United States (Oregon).</p>
+<h3>What is stored</h3>
+<div class="wrap"><table>
+  <tr><th>Information</th><th>Why</th></tr>
+  <tr><td>A random device ID made by the app (for example <code>b1acc80b-…</code>)</td><td>To keep your settings together. It isn’t your phone’s serial number or advertising ID, and it isn’t linked to your name, email or phone number.</td></tr>
+  <tr><td>Your saved spots: name, location, and whether alerts are on for each</td><td>To check the National Weather Service for warnings there.</td></tr>
+  <tr><td>Your alert settings: storm alerts on/off, warnings only or also advisories, daily activity alert on/off</td><td>To send only what you asked for.</td></tr>
+  <tr><td>Your time zone, phone type (iPhone/Android), boat, and picked activities</td><td>To show times correctly and work out the daily activity alert.</td></tr>
+  <tr><td>A push notification token (only once notifications are switched on in the app)</td><td>So Apple can deliver the notification to your phone.</td></tr>
+  <tr><td>A history of alerts sent to your phone</td><td>So you never get the same alert twice.</td></tr>
+</table></div>
+<h3>When it’s sent, and how long it’s kept</h3>
+<ul>
+  <li>The app sends this only while storm alerts or the daily activity alert is on (storm alerts are on by default). It updates the server a moment after you change a spot or setting, and checks in once a day when you open the app.</li>
+  <li>If you turn <strong>all</strong> alerts off, the app deletes your data from the server, and nothing more is sent.</li>
+  <li>The history of alerts sent to your phone is deleted automatically after <strong>30 days</strong>.</li>
+  <li>If your phone doesn’t check in for <strong>6 months</strong> (for example, you deleted the app without tapping <em>Delete my data</em>), everything about it is deleted from the server automatically.</li>
+  <li>Otherwise, it’s kept until you delete it (section 7).</li>
+</ul>
+<p>To check for warnings, the alert server itself sends your saved spots’ locations to the National Weather Service every few minutes, and, for the daily activity alert, to the weather services in section 5. It sends nothing else about you.</p>
+<h3>Who can see it</h3>
+<p>Only us, through the server’s admin tools, to run and fix the alert service. The app’s public key can’t read it back. We don’t sell it, share it with advertisers, or use it to track you.</p>
+
+<h2>5. Services the app uses</h2>
+<p>The app gets its information from these services. Like any website, they may keep short technical logs of requests (such as IP address and time) to run their service.</p>
+<div class="wrap"><table>
+  <tr><th>Service</th><th>What it receives</th><th>What for</th></tr>
+  <tr><td><a href="https://www.weather.gov/privacy">National Weather Service</a> (NOAA)</td><td>A spot’s location</td><td>Forecasts and official weather alerts</td></tr>
+  <tr><td><a href="https://open-meteo.com/en/terms">Open-Meteo</a></td><td>A spot’s location (and a date, for memories)</td><td>Backup forecasts, waves, water temperature, past weather</td></tr>
+  <tr><td><a href="https://www.usgs.gov/policies-and-notices">U.S. Geological Survey</a></td><td>A small area around a spot</td><td>Water temperature from nearby gauges</td></tr>
+  <tr><td><a href="https://tidesandcurrents.noaa.gov/privacy.html">NOAA Tides &amp; Currents</a></td><td>The ID of the tide station nearest a spot</td><td>Tide times</td></tr>
+  <tr><td><a href="https://www.komoot.com/privacy">Photon</a> (by komoot)</td><td>What you type in place search, and your rough area</td><td>Finding places to save as spots</td></tr>
+  <tr><td><a href="https://supabase.com/privacy">Supabase</a></td><td>The alert data in section 4</td><td>Running our alert server</td></tr>
+  <tr><td><a href="https://expo.dev/privacy">Expo</a> push service and Apple Push Notification service (once notifications are switched on)</td><td>Your push token and the alert text</td><td>Delivering notifications</td></tr>
+  <tr><td><a href="https://www.revenuecat.com/privacy">RevenueCat</a> (only if a paid subscription is added later)</td><td>An anonymous purchase ID and your subscription status from Apple</td><td>Checking whether a subscription is active. Payments are handled by Apple; we never see your payment details.</td></tr>
+</table></div>
+
+<h2>6. What we don’t do</h2>
+<ul>
+  <li>No accounts, logins, or collecting your name, email address or phone number in the app.</li>
+  <li>No advertising, and no selling or renting of data.</li>
+  <li>No tracking across other companies’ apps or websites, and no use of your phone’s advertising identifier.</li>
+  <li>No analytics or crash-reporting tools.</li>
+  <li>No contacts, microphone, health or other personal data.</li>
+</ul>
+
+<h2>7. Your choices and deleting your data</h2>
+<ul>
+  <li><strong>Delete my data:</strong> in the app, go to <em>Me → Privacy → Delete my data</em>. This removes everything this phone sent to the alert server (device ID, saved spots, settings, push token, alert history) and turns alerts off. Your spots, boat and memories on the phone stay.</li>
+  <li><strong>Turn alerts off:</strong> turning off storm alerts and the daily activity alert also deletes your data from the server.</li>
+  <li><strong>Turn off a single spot:</strong> in <em>Me → Notifications</em>.</li>
+  <li><strong>Location and photos:</strong> change access any time in your phone’s Settings.</li>
+  <li><strong>Deleted the app?</strong> Your data is removed from the server automatically after 6 months. To remove it sooner, email us.</li>
+  <li><strong>By email:</strong> write to captainscall.help@gmail.com. Because there are no accounts, please include the date you last used the app and the names of your saved spots so we can find your data.</li>
+</ul>
+
+<h2>8. Children</h2>
+<p>Captain’s Call isn’t meant for children under 13, and we don’t knowingly collect information from them.</p>
+
+<h2>9. Security</h2>
+<p>Information is sent over encrypted connections (HTTPS). Our alert server only lets the app save and delete its own device’s data, and the server’s secret keys are never put in the app. No system is perfectly secure, so we collect as little as we can.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If we change what the app collects or how it’s used, we’ll update this page and the effective date, and point out important changes in the app.</p>
+
+<h2>11. Contact</h2>
+<p>Questions or requests: Aaron James Wachob, <a href="mailto:captainscall.help@gmail.com">captainscall.help@gmail.com</a>.</p>
+</main>
+</body>
+</html>
